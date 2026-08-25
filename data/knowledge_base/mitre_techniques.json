@@ -1,0 +1,45 @@
+{
+  "curation_note": "Small project-curated mapping subset. Technique IDs and reference URLs point to MITRE ATT&CK; descriptions and indicators below are project summaries, not an official MITRE dataset export.",
+  "techniques": [
+    {
+      "technique_id": "T1110",
+      "technique_name": "Brute Force",
+      "description": "Curated project mapping for repeated authentication attempts that are consistent with password guessing.",
+      "relevant_indicators": ["Multiple failed SSH logins from one source", "Repeated failures within a short time window"],
+      "source": "MITRE ATT&CK Enterprise; curated project mapping",
+      "reference_url": "https://attack.mitre.org/techniques/T1110/"
+    },
+    {
+      "technique_id": "T1078",
+      "technique_name": "Valid Accounts",
+      "description": "Curated project mapping for a successful authentication observed after repeated failures; the logs do not establish credential compromise.",
+      "relevant_indicators": ["Successful SSH login after repeated failures from the same source"],
+      "source": "MITRE ATT&CK Enterprise; curated project mapping",
+      "reference_url": "https://attack.mitre.org/techniques/T1078/"
+    },
+    {
+      "technique_id": "T1059.001",
+      "technique_name": "Command and Scripting Interpreter: PowerShell",
+      "description": "Curated project mapping for an event that explicitly records PowerShell execution.",
+      "relevant_indicators": ["PowerShell execution", "Encoded-command marker"],
+      "source": "MITRE ATT&CK Enterprise; curated project mapping",
+      "reference_url": "https://attack.mitre.org/techniques/T1059/001/"
+    },
+    {
+      "technique_id": "T1136",
+      "technique_name": "Create Account",
+      "description": "Curated project mapping for an observed new user creation event.",
+      "relevant_indicators": ["New local user created"],
+      "source": "MITRE ATT&CK Enterprise; curated project mapping",
+      "reference_url": "https://attack.mitre.org/techniques/T1136/"
+    },
+    {
+      "technique_id": "T1046",
+      "technique_name": "Network Service Discovery",
+      "description": "Curated project mapping for multiple destination ports contacted by one source in a short interval.",
+      "relevant_indicators": ["Many destination ports", "One source IP", "Short time window"],
+      "source": "MITRE ATT&CK Enterprise; curated project mapping",
+      "reference_url": "https://attack.mitre.org/techniques/T1046/"
+    }
+  ]
+}
